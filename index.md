@@ -34,8 +34,3 @@ Pavol je najvýkonnejším vizuálnym pozorovateľom premenných hviezd na Slove
 #### Komunikácia s účastníkmi
 ![foto Veronika Dubovska](/assets/veve.png)
 Nápadníčka, cestovateľka a obdivovateľka krásy. Vyštudovala matematiku a fyziku, venovala sa umeniu, hlavne sklenenej plastike. V posledných rokoch sa preslávila ako organizátorka astroturizmu v regióne Poloniny na východe Slovenska. V Piconcillo sa venovať doplnkovým aktivitám pre verejnosť, do čoho spadá aj organizácia tohto krúžku.
-
-### Janík Dubovský
-#### Technické zabezpečenie
-![foto Jan Dubovsky](/assets/janik.jpeg)
-Napriek mladému veku má Janík praktické skúsenosti s realizáciou teleskop hostingu na Astronomickom observatóriu na Kolonickom sedle. Vyvinul softvér na ovládanie odsúvania striech a programovateľných zásuviek. Pre teleskop hosting v Piconcillo pripravil ovládanie zariadení na báze Home Assistant. Autor názvu „Bombol".
