@@ -1,7 +1,7 @@
 ---
 layout: home
 ---
-![logo bombol.space](/assets/logo.png)
+![logo bombol.space](/assets/bombol-logo.png) ![M45](/assets/m45.png) 
 
 # Astrokrúžok pre domškolákov
 
