@@ -28,17 +28,14 @@ Iniciatíva medzi domškoláckymi rodinami. Vysielame online cez Google Meet ka�
 ### Pavol A. Dubovský
 #### Sprievodca vesmírom
 ![foto Pavol A. Dubovsky](/assets/dpv.jpg)
-
-Pavol je najvýkonnejším vizuálnym pozorovateľom premenných hviezd na Slovensku všetkých čias. Má však skúsenosti aj so všetkými digitálnymi spôsobmi astronomických pozorovaní v optickej oblasti. Najmä vďaka takmer dvadsaťročnému pôsobeniu na Astronomickom observatóriu na Kolonickom sedle. Výsledky jeho odborných pozorovaní sú zverejnené vo vyše 160 publikáciách v recenzovaných časopisoch, ktorých je spoluautorom alebo autorom. Pripravil a manažoval viaceré rozvojové projekty podporené z Európskych fondov. V súčasnosti pôsobí v Andalúzskom Piconcillo ako administrátor projektu teleskop hostingu. Viac na osobnej stránke var.kozmos.sk.
+ Pavol je najvýkonnejším vizuálnym pozorovateľom premenných hviezd na Slovensku všetkých čias. Má však skúsenosti aj so všetkými digitálnymi spôsobmi astronomických pozorovaní v optickej oblasti. Najmä vďaka takmer dvadsaťročnému pôsobeniu na Astronomickom observatóriu na Kolonickom sedle. Výsledky jeho odborných pozorovaní sú zverejnené vo vyše 160 publikáciách v recenzovaných časopisoch, ktorých je spoluautorom alebo autorom. Pripravil a manažoval viaceré rozvojové projekty podporené z Európskych fondov. V súčasnosti pôsobí v Andalúzskom Piconcillo ako administrátor projektu teleskop hostingu. Viac na osobnej stránke var.kozmos.sk.
 
 ### Veronika Dubovská
 #### Komunikácia s účastníkmi
 ![foto Veronika Dubovska](/assets/veve.png)
-
-Nápadníčka, cestovateľka a obdivovateľka krásy. Vyštudovala matematiku a fyziku, venovala sa umeniu, hlavne sklenenej plastike. V posledných rokoch sa preslávila ako organizátorka astroturizmu v regióne Poloniny na východe Slovenska. V Piconcillo sa venovať doplnkovým aktivitám pre verejnosť, do čoho spadá aj organizácia tohto krúžku.
+ Nápadníčka, cestovateľka a obdivovateľka krásy. Vyštudovala matematiku a fyziku, venovala sa umeniu, hlavne sklenenej plastike. V posledných rokoch sa preslávila ako organizátorka astroturizmu v regióne Poloniny na východe Slovenska. V Piconcillo sa venovať doplnkovým aktivitám pre verejnosť, do čoho spadá aj organizácia tohto krúžku.
 
 ### Janík Dubovský
 #### Technické zabezpečenie
 ![foto Jan Dubovsky](/assets/janik.jpeg)
-
-Napriek mladému veku má Janík praktické skúsenosti s realizáciou teleskop hostingu na Astronomickom observatóriu na Kolonickom sedle. Vyvinul softvér na ovládanie odsúvania striech a programovateľných zásuviek. Pre teleskop hosting v Piconcillo pripravil ovládanie zariadení na báze Home Assistant. Autor názvu „Bombol".
+ Napriek mladému veku má Janík praktické skúsenosti s realizáciou teleskop hostingu na Astronomickom observatóriu na Kolonickom sedle. Vyvinul softvér na ovládanie odsúvania striech a programovateľných zásuviek. Pre teleskop hosting v Piconcillo pripravil ovládanie zariadení na báze Home Assistant. Autor názvu „Bombol".
