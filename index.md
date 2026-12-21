@@ -1,7 +1,7 @@
 ---
 layout: home
 ---
-![logo bombol.space](/assets/logo.png)
+![logo bombol.space](/assets/bombol-logo.png)
 
 # Astrokrúžok pre domškolákov
 
@@ -16,7 +16,7 @@ Iniciatíva medzi domškoláckymi rodinami. Vysielame online cez Google Meet ka�
 * [Stretnutie č, 6 (PDF)](/assets/6.pdf)
 * [Stretnutie č, 8 (PDF)](/assets/8.pdf)
 
-## Prednáškky
+## Prednášky
 * [Betlehemská hviezda (PDF)](/assets/Betlehemska-hviezda.pdf)
 
 ## Užitočné materiály
