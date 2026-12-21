@@ -6,7 +6,7 @@ layout: home
 
 Here is some introductory text about what I do.
 
-![Alt text describing the image](/assets/photo.jpg)
+![Alt text describing the image](/assets/photo.png)
 
 ## Downloads
 
