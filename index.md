@@ -27,7 +27,7 @@ Iniciatíva medzi domškoláckymi rodinami. Vysielame online cez Google Meet ka�
 ## Organizátori
 ### Pavol A. Dubovský
 #### Sprievodca vesmírom
-![foto Pavol A. Dubovsky](/assets/dpvTNO-1024x655.jpg)
+![foto Pavol A. Dubovsky](/assets/dpv.jpg)
 Pavol je najvýkonnejším vizuálnym pozorovateľom premenných hviezd na Slovensku všetkých čias. Má však skúsenosti aj so všetkými digitálnymi spôsobmi astronomických pozorovaní v optickej oblasti. Najmä vďaka takmer dvadsaťročnému pôsobeniu na Astronomickom observatóriu na Kolonickom sedle. Výsledky jeho odborných pozorovaní sú zverejnené vo vyše 160 publikáciách v recenzovaných časopisoch, ktorých je spoluautorom alebo autorom. Pripravil a manažoval viaceré rozvojové projekty podporené z Európskych fondov. V súčasnosti pôsobí v Andalúzskom Piconcillo ako administrátor projektu teleskop hostingu. Viac na osobnej stránke var.kozmos.sk.
 
 ### Veronika Dubovská
