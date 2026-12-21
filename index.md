@@ -14,7 +14,6 @@ Iniciatíva medzi domškoláckymi rodinami. Vysielame online cez Google Meet ka�
 * [Stretnutie č, 4 (PDF)](/assets/4.pdf)
 * [Stretnutie č, 5 (PDF)](/assets/5.pdf)
 * [Stretnutie č, 6 (PDF)](/assets/6.pdf)
-* [Stretnutie č, 7 (PDF)](/assets/7.pdf)
 * [Stretnutie č, 8 (PDF)](/assets/8.pdf)
 
 ## Prednáškky
@@ -25,12 +24,11 @@ Iniciatíva medzi domškoláckymi rodinami. Vysielame online cez Google Meet ka�
 * [Príručka pre vedenie astronomického krúžku (PDF)](/assets/Prirucka.pdf)
 * [Príručka k ďalekohľadom (PDF)](/assets/prirucka_k_dalekohladom.pdf)
 
-
 ## Organizátori
 ### Pavol A. Dubovský
 #### Sprievodca vesmírom
 ![foto Pavol A. Dubovsky](/assets/dpvTNO-1024x655.jpg)
-Pavol je najvýkonnejším vizuálnym pozorovateľom premenných hviezd na Slovensku všetkých čias. Má však skúsenosti aj so všetkými digitálnymi spôsobmi astronomických pozorovaní v optickej oblasti. Najmä vďaka takmer dvadsaťročnému pôsobeniu na Astronomickom observatóriu na Kolonickom sedle. Tu sa mu podarilo sprevádzkovať prvý teleskop hosting na Slovensku. Výsledky jeho odborných pozorovaní sú zverejnené vo vyše 160 publikáciách v recenzovaných časopisoch, ktorých je spoluautorom alebo autorom. Pripravil a manažoval viaceré rozvojové projekty podporené z Európskych fondov. V súčasnosti pôsobí v Andalúzskom Piconcillo ako administrátor projektu teleskop hostingu. Viac na osobnej stránke var.kozmos.sk.
+Pavol je najvýkonnejším vizuálnym pozorovateľom premenných hviezd na Slovensku všetkých čias. Má však skúsenosti aj so všetkými digitálnymi spôsobmi astronomických pozorovaní v optickej oblasti. Najmä vďaka takmer dvadsaťročnému pôsobeniu na Astronomickom observatóriu na Kolonickom sedle. Výsledky jeho odborných pozorovaní sú zverejnené vo vyše 160 publikáciách v recenzovaných časopisoch, ktorých je spoluautorom alebo autorom. Pripravil a manažoval viaceré rozvojové projekty podporené z Európskych fondov. V súčasnosti pôsobí v Andalúzskom Piconcillo ako administrátor projektu teleskop hostingu. Viac na osobnej stránke var.kozmos.sk.
 
 ### Veronika Dubovská
 #### Komunikácia s účastníkmi
